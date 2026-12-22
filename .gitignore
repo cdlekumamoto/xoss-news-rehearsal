@@ -1,0 +1,15 @@
+# 組み立て・確認用の一時ファイル（ここだけに書く）
+.cache/
+# Obsidian の設定（ZIP に同梱するが追跡しない）
+vault/.obsidian/
+# OS が作るファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+# エディタの一時ファイル
+*~
+*.swp
+*.tmp
+# 個人の設定
+.claude/settings.local.json
+CLAUDE.local.md

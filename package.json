@@ -1,0 +1,12 @@
+{
+  "name": "xoss-news-session08",
+  "private": true,
+  "type": "module",
+  "description": "XOSS POINT. 第8回 わたしが選んだ 2026年のニュース（練習用）",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": { "node": ">=24" }
+}

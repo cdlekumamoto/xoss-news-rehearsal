@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja" data-color="{{color}}" data-effect="{{effect}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>わたしが選んだ 2026年のニュース</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header>
+  <h1>わたしが選んだ 2026年のニュース</h1>
+  <p class="lead">確かめたニュースの数だけ、窓に灯りがともります。</p>
+</header>
+{{devnote}}
+<section class="town" aria-label="冬の夜の街。窓を選ぶと記事に移ります">
+  <svg class="skyline" viewBox="0 0 600 220" aria-hidden="true" focusable="false">
+    <rect x="10" y="90" width="110" height="130" rx="4"/>
+    <rect x="130" y="50" width="90" height="170" rx="4"/>
+    <polygon points="230,220 230,110 290,70 350,110 350,220"/>
+    <rect x="360" y="80" width="100" height="140" rx="4"/>
+    <rect x="470" y="120" width="120" height="100" rx="4"/>
+    <rect x="0" y="214" width="600" height="6"/>
+  </svg>
+  <div class="windows">{{windows}}</div>
+</section>
+<main>
+{{articles}}
+</main>
+{{message}}
+<footer>
+  <p>この内容は、作成者が原文と照らして確かめたものです。誤りがあれば出典をご確認ください。</p>
+  <p><button type="button" id="toggle">雨と雪を止める</button></p>
+</footer>
+<script src="scene.js"></script>
+</body>
+</html>
