@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(/vault/調査メモ/**)",
+      "Edit(/vault/テーマ.md)",
+      "Edit(/vault/型/**)",
+      "Edit(/vault/00_最初に読む.md)",
+      "Edit(/content/message.md)",
+      "Edit(/scripts/**)",
+      "Edit(/src/**)",
+      "Edit(/.github/**)",
+      "Edit(/package.json)",
+      "Edit(/.gitignore)",
+      "Edit(/.gitattributes)",
+      "Edit(/.claude/**)",
+      "Edit(/CLAUDE.md)",
+      "Edit(/SPEC.md)",
+      "Edit(/README.md)",
+      "Bash(git commit *)",
+      "Bash(git tag *)",
+      "Bash(git push *)",
+      "Bash(git reset *)",
+      "Bash(git checkout *)",
+      "Bash(git restore *)"
+    ]
+  }
+}
